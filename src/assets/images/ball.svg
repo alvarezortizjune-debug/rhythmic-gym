@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <radialGradient id="ballGrad" cx="30%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#74c0fc"/>
+      <stop offset="100%" stop-color="#1c7ed6"/>
+    </radialGradient>
+  </defs>
+  <circle cx="50" cy="50" r="40" fill="url(#ballGrad)" />
+  <circle cx="35" cy="35" r="10" fill="white" opacity="0.3" />
+</svg>

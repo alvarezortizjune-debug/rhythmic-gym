@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <g transform="rotate(15, 50, 50)">
+    <path d="M45,20 L55,20 L58,40 L52,80 L48,80 L42,40 Z" fill="#da77f2" />
+    <circle cx="50" cy="18" r="8" fill="#da77f2" />
+  </g>
+  <g transform="rotate(-15, 50, 50) translate(10, 0)">
+    <path d="M45,20 L55,20 L58,40 L52,80 L48,80 L42,40 Z" fill="#be4bdb" />
+    <circle cx="50" cy="18" r="8" fill="#be4bdb" />
+  </g>
+</svg>

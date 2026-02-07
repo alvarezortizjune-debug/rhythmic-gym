@@ -1,0 +1,136 @@
+:root {
+  /* Base Theme - Light/Clean Sporty */
+  --color-bg: #f8f9fa;
+  --color-surface: #ffffff;
+  --color-surface-hover: #f1f3f5;
+  --color-text: #212529;
+  --color-text-muted: #868e96;
+  --color-border: #dee2e6;
+
+  /* Section Colors - Will be assigned to --theme-color in runtime or specific classes */
+  --color-warmup: #ff922b;
+  /* Orange */
+  --color-difficulty: #339af0;
+  /* Blue */
+  --color-apparatus: #cc5de8;
+  /* Grape/Pink */
+  --color-analyzer: #20c997;
+  /* Teal */
+
+  /* Default Primary (Gold/Premium stays as accent) */
+  --color-primary: #fab005;
+  --color-accent: #5c7cfa;
+
+  /* Spacing */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+
+  /* Border Radius */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.1);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+
+  /* Typography */
+  --font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  --transition-normal: 0.3s ease;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: #e9ecef;
+  /* Darker background outside app */
+  color: var(--color-text);
+  line-height: 1.5;
+  margin: 0;
+}
+
+#root {
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+  min-height: 100vh;
+  background-color: var(--color-bg);
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Section Themes */
+.theme-warmup {
+  --theme-color: var(--color-warmup);
+}
+
+.theme-difficulties {
+  --theme-color: var(--color-difficulty);
+}
+
+.theme-apparatus {
+  --theme-color: var(--color-apparatus);
+}
+
+.theme-analyzer {
+  --theme-color: var(--color-analyzer);
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  font-family: inherit;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Utilities */
+.container {
+  padding: var(--spacing-md);
+  width: 100%;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.text-muted {
+  color: var(--color-text-muted);
+}
+
+.flex-col {
+  display: flex;
+  flex-direction: column;
+}
+
+.card {
+  background: var(--color-surface);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--color-border);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn var(--transition-normal) forwards;
+}

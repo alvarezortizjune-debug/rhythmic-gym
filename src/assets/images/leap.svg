@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+    <!-- Stylized Split Leap -->
+  <path d="M20,60 Q30,50 40,55 L60,40 Q70,30 80,20 M60,40 L70,55 Q80,70 90,80" 
+        fill="none" stroke="#339af0" stroke-width="5" stroke-linecap="round" />
+  <circle cx="50" cy="30" r="6" fill="#339af0" />
+</svg>
